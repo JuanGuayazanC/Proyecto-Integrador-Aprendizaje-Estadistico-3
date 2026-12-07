@@ -1,8 +1,49 @@
-# Repositorio general — Proyecto Integrador – Aprendizaje Estadístico 3
+# Proyecto Integrador – Aprendizaje Estadístico 3 (PRI2IT)
 
-**Autor:** Juan Sebastián Guayazán Clavijo
-**Curso:** Estadística bayesiana y Proyecto Integrador – Aprendizaje Estadístico 3, ECI Julio Garavito, 2026-2
+Agrupa los talleres, parciales, recursos y el proyecto del curso.
 
-Material general del curso: apuntes y resúmenes (primer y segundo tercio), parciales, talleres, tareas, plantilla del proyecto y presentación. No contiene código; los ejercicios son de cálculo a mano.
+## Autor
 
-El proyecto del equipo está en [Siniestros-Viales-Bogota-Bayesiano-PRI2IT](https://github.com/JuanGuayazanC/Siniestros-Viales-Bogota-Bayesiano-PRI2IT).
+[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
+Escuela Colombiana de Ingeniería Julio Garavito
+
+## Estructura del proyecto
+
+```
+Proyecto-Integrador-Aprendizaje-Estadistico-3/
+└── Proyectos/
+    └── Siniestros-Viales-Bogota-Bayesiano-PRI2IT/
+```
+
+## Temas del curso
+
+- Estadística bayesiana: priors conjugados, verosimilitud y posterior.
+- Modelos Beta-Binomial, Gamma-Poisson y jerárquicos.
+- Verificación de modelos con JAGS.
+
+## Cosas a tener en cuenta
+
+- Cada repositorio corresponde a una actividad puntual o al proyecto del curso; el tipo de actividad está indicado en la descripción de cada repositorio, no en su nombre.
+- El proyecto del curso tiene una estructura de README distinta a la del resto de actividades académicas, ya que corresponde a un trabajo de análisis extendido y no a una entrega puntual.
+- Los talleres, parciales y apuntes de este curso son material de cálculo a mano, sin código, y no tienen repositorio propio.
+
+## Profesor
+
+Juan Daniel Triana Manjarrés.
+
+## Cómo usar este repositorio
+
+Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Proyectos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+
+- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
+- **Para tener todo el contenido en tu máquina**:
+
+```bash
+git clone --recurse-submodules https://github.com/JuanGuayazanC/Proyecto-Integrador-Aprendizaje-Estadistico-3.git
+```
+
+Si ya clonaste el repositorio sin submódulos:
+
+```bash
+git submodule update --init --recursive
+```
