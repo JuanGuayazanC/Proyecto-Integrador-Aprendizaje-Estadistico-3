@@ -31,6 +31,12 @@ Proyecto-Integrador-Aprendizaje-Estadistico-3/
 
 Juan Daniel Triana Manjarrés.
 
+## Herramientas
+
+- **R** y **R Markdown** — análisis de siniestros viales e informe principal reproducible.
+- **JAGS** (`rjags` y `coda`) — verificación de los modelos y extensión jerárquica.
+- **Shiny** — aplicación local de decisión por localidad.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Proyectos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
