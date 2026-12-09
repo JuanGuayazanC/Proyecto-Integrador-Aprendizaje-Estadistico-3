@@ -1,3 +1,15 @@
 [submodule "Proyectos/Siniestros-Viales-Bogota-Bayesiano-PRI2IT"]
 	path = Proyectos/Siniestros-Viales-Bogota-Bayesiano-PRI2IT
 	url = https://github.com/JuanGuayazanC/Siniestros-Viales-Bogota-Bayesiano-PRI2IT.git
+[submodule "Recursos/Bondad-de-Ajuste-y-Normalidad-PRI2IT"]
+	path = Recursos/Bondad-de-Ajuste-y-Normalidad-PRI2IT
+	url = https://github.com/JuanGuayazanC/Bondad-de-Ajuste-y-Normalidad-PRI2IT.git
+[submodule "Recursos/Generacion-de-Aleatorios-y-Monte-Carlo-PRI2IT"]
+	path = Recursos/Generacion-de-Aleatorios-y-Monte-Carlo-PRI2IT
+	url = https://github.com/JuanGuayazanC/Generacion-de-Aleatorios-y-Monte-Carlo-PRI2IT.git
+[submodule "Recursos/MCMC-con-JAGS-y-Stan-PRI2IT"]
+	path = Recursos/MCMC-con-JAGS-y-Stan-PRI2IT
+	url = https://github.com/JuanGuayazanC/MCMC-con-JAGS-y-Stan-PRI2IT.git
+[submodule "Recursos/Priors-Conjugados-y-Predictiva-Posterior-PRI2IT"]
+	path = Recursos/Priors-Conjugados-y-Predictiva-Posterior-PRI2IT
+	url = https://github.com/JuanGuayazanC/Priors-Conjugados-y-Predictiva-Posterior-PRI2IT.git

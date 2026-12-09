@@ -11,6 +11,11 @@ Escuela Colombiana de Ingeniería Julio Garavito
 
 ```
 Proyecto-Integrador-Aprendizaje-Estadistico-3/
+├── Recursos/
+│   ├── Bondad-de-Ajuste-y-Normalidad-PRI2IT/
+│   ├── Generacion-de-Aleatorios-y-Monte-Carlo-PRI2IT/
+│   ├── MCMC-con-JAGS-y-Stan-PRI2IT/
+│   └── Priors-Conjugados-y-Predictiva-Posterior-PRI2IT/
 └── Proyectos/
     └── Siniestros-Viales-Bogota-Bayesiano-PRI2IT/
 ```
@@ -36,6 +41,8 @@ Juan Daniel Triana Manjarrés.
 - **R** y **R Markdown** — análisis de siniestros viales e informe principal reproducible.
 - **JAGS** (`rjags` y `coda`) — verificación de los modelos y extensión jerárquica.
 - **Shiny** — aplicación local de decisión por localidad.
+- **Python** (`numpy`, `scipy`, `statsmodels`, `sympy`) — equivalentes de los scripts de R de los recursos.
+- **rstan** — modelo Beta-Binomial con Stan en el recurso de MCMC.
 
 ## Cómo usar este repositorio
 
