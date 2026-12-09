@@ -1,4 +1,4 @@
-# Proyecto Integrador – Aprendizaje Estadístico 3 (PRI2IT)
+# Proyecto Integrador 2 – Aprendizaje Estadístico 3 (PRI2IT)
 
 Agrupa los talleres, parciales, recursos y el proyecto del curso.
 
