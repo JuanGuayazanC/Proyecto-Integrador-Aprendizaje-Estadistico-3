@@ -1,35 +1,46 @@
 # Proyecto Integrador 2 – Aprendizaje Estadístico 3 (PRI2IT)
 
-Agrupa los talleres, parciales, recursos y el proyecto del curso.
+Agrupa las actividades académicas y los proyectos del curso.
 
-## Autor
+Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, consulta [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
-[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
+## Sobre la materia
 
-## Información académica
-
+**Proyecto Integrador 2 – Aprendizaje Estadístico 3 (PRI2IT)**  
 **Unidad académica:** Coordinación de Ingeniería Estadística (IEST)  
 **Programa:** Ingeniería Estadística  
-**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito
+
+**Profesor:** JUAN DANIEL TRIANA MANJARRÉS  
+**Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
+
+## Proyectos destacados
+
+- [Letalidad Vial por Localidad en Bogotá](https://github.com/JuanGuayazanC/Siniestros-Viales-Bogota-Bayesiano-PRI2IT): Estima por localidad la probabilidad de siniestros viales con muertos en Bogotá mediante modelos bayesianos.
 
 ## Estructura del proyecto
 
-```
-Proyecto-Integrador-Aprendizaje-Estadistico-3/
-├── Recursos/
-│   ├── Bondad-de-Ajuste-y-Normalidad-PRI2IT/
-│   ├── Generacion-de-Aleatorios-y-Monte-Carlo-PRI2IT/
-│   ├── MCMC-con-JAGS-y-Stan-PRI2IT/
-│   └── Priors-Conjugados-y-Predictiva-Posterior-PRI2IT/
-└── Proyectos/
-    └── Siniestros-Viales-Bogota-Bayesiano-PRI2IT/
+```text
+📦 Proyecto-Integrador-Aprendizaje-Estadistico-3
+ ┣ 📂 Recursos/
+ ┃ ┣ 🔗 Bondad-de-Ajuste-y-Normalidad-PRI2IT    # Recurso: Bondad de ajuste y pruebas de normalidad
+ ┃ ┣ 🔗 Generacion-de-Aleatorios-y-Monte-Carlo-PRI2IT    # Recurso: Generación de aleatorios y Monte Carlo
+ ┃ ┣ 🔗 MCMC-con-JAGS-y-Stan-PRI2IT    # Recurso: MCMC con JAGS y Stan
+ ┃ ┗ 🔗 Priors-Conjugados-y-Predictiva-Posterior-PRI2IT    # Recurso: Priors conjugados y predictiva posterior
+ ┣ 📂 Proyectos/
+ ┃ ┗ 🔗 Siniestros-Viales-Bogota-Bayesiano-PRI2IT    # Proyecto: Letalidad Vial por Localidad en Bogotá
+ ┣ ⚙️ .gitmodules    # Rutas y URL de los submódulos
+ ┗ 📄 README.md      # Este archivo
 ```
 
 ## Temas del curso
 
+El curso aborda los siguientes temas.
+
 - Estadística bayesiana: priors conjugados, verosimilitud y posterior.
 - Modelos Beta-Binomial, Gamma-Poisson y jerárquicos.
 - Verificación de modelos con JAGS.
+- Simulación Monte Carlo y diagnóstico de convergencia de cadenas MCMC.
 
 ## Cosas a tener en cuenta
 
@@ -37,31 +48,30 @@ Proyecto-Integrador-Aprendizaje-Estadistico-3/
 - El proyecto del curso tiene una estructura de README distinta a la del resto de actividades académicas, ya que corresponde a un trabajo de análisis extendido y no a una entrega puntual.
 - Los talleres, parciales y apuntes de este curso son material de cálculo a mano, sin código, y no tienen repositorio propio.
 
-## Profesor
-
-Juan Daniel Triana Manjarrés.
-
 ## Herramientas
 
-- **R** y **R Markdown** — análisis de siniestros viales e informe principal reproducible.
-- **JAGS** (`rjags` y `coda`) — verificación de los modelos y extensión jerárquica.
-- **Shiny** — aplicación local de decisión por localidad.
-- **Python** (`numpy`, `scipy`, `statsmodels`, `sympy`) — equivalentes de los scripts de R de los recursos.
-- **rstan** — modelo Beta-Binomial con Stan en el recurso de MCMC.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" alt="Logo de Git" title="Git" />
+</p>
+
+- **R y R Markdown:** análisis de siniestros viales e informes reproducibles.
+- **JAGS y rjags:** verificación de modelos bayesianos.
+- **Shiny:** aplicación local de consulta por localidad.
+- **Python:** equivalentes de los scripts de R.
+- **rstan:** modelo Beta-Binomial con Stan.
+- **Git:** gestión de los repositorios y submódulos.
 
 ## Cómo usar este repositorio
 
-Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Proyectos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+Este repositorio no contiene código directamente. Cada submódulo de git apunta al repositorio de una actividad o proyecto, con su propio README.
 
-- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
-- **Para tener todo el contenido en tu máquina**:
+> [!TIP]
+> En GitHub, abre la carpeta de una actividad para consultar su repositorio y README.
 
-```bash
-git clone --recurse-submodules https://github.com/JuanGuayazanC/Proyecto-Integrador-Aprendizaje-Estadistico-3.git
-```
+## Acceso y aportes
 
-Si ya clonaste el repositorio sin submódulos:
+Si quieres consultar las actividades privadas o contribuir, [abre un issue](https://github.com/JuanGuayazanC/Proyecto-Integrador-Aprendizaje-Estadistico-3/issues/new) en este repositorio.
 
-```bash
-git submodule update --init --recursive
-```
+Explora, estudia y colabora. 🌱
