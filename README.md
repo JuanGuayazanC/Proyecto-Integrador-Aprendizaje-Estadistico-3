@@ -51,9 +51,8 @@ El curso aborda los siguientes temas.
 ## Herramientas
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" alt="Logo de Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />
 </p>
 
 - **R y R Markdown:** análisis de siniestros viales e informes reproducibles.
@@ -61,7 +60,6 @@ El curso aborda los siguientes temas.
 - **Shiny:** aplicación local de consulta por localidad.
 - **Python:** equivalentes de los scripts de R.
 - **rstan:** modelo Beta-Binomial con Stan.
-- **Git:** gestión de los repositorios y submódulos.
 
 ## Cómo usar este repositorio
 
